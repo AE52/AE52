@@ -18,9 +18,9 @@ I run Kubernetes and AWS infrastructure and write the backends that live on it. 
 <p><a href="https://ae52.github.io/kentora/"><b>Play it</b></a> · <a href="https://github.com/AE52/kentora">Source</a> · TypeScript, PixiJS</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/AE52/stopmyreq"><img src="assets/stopmyreq.jpg" alt="StopMyReq showing a list of captured requests"></a>
+<a href="https://github.com/AE52/stopmyreq"><img src="assets/stopmyreq.jpg" alt="StopMyReq showing security findings for a test site"></a>
 <h3>StopMyReq</h3>
-<p>Stops every request from your open browser windows with one key. Also holds, edits and resends them. For macOS and Windows.</p>
+<p>Stops every request from your open browser windows with one key, and has the tools to test your own web apps: rules, a request runner, security checks and scripts. For macOS and Windows.</p>
 <p><a href="https://github.com/AE52/stopmyreq/releases/latest"><b>Download</b></a> · <a href="https://github.com/AE52/stopmyreq">Source</a> · JavaScript, Electron</p>
 </td>
 </tr>
